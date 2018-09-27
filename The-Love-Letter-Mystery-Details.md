@@ -19,3 +19,11 @@ Complete the *theLoveLetterMystery* function in the editor below.  It should ret
 theLoveLetterMystery has the following parameter(s):  
 
 - *s*: a string
+
+INPUT:
+
+4
+abc
+abcba
+abcd
+cba
