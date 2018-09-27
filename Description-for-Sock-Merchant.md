@@ -13,3 +13,8 @@ sockMerchant has the following parameter(s):
 
 - *n*: the number of socks in the pile  
 - *ar*: the colors of each sock  
+
+INPUT:
+
+9
+10 20 20 10 10 30 50 10 20
